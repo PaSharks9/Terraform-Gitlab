@@ -1,0 +1,30 @@
+# --- Terraform ---------------------------------------------------------------
+
+# Plugin/provider scaricati da "terraform init"
+.terraform/
+.terraform.tfstate.lock.info
+
+# File di stato: POSSONO CONTENERE SEGRETI -> mai committare
+*.tfstate
+*.tfstate.*
+
+# Variabili con valori reali / segreti -> non committare
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Configurazione del backend remoto (puo' contenere credenziali)
+backend.hcl
+
+# File di crash di Terraform
+crash.log
+crash.*.log
+
+# Override locali
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# NB: .terraform.lock.hcl VA committato! Blocca le versioni dei provider
+# garantendo run riproducibili. Non aggiungerlo a questo .gitignore.

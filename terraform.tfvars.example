@@ -1,0 +1,12 @@
+# Copia questo file in "terraform.tfvars" e personalizza i valori.
+#   cp terraform.tfvars.example terraform.tfvars
+#
+# terraform.tfvars NON va committato (vedi .gitignore): contiene la TUA config.
+# NB: l'elenco di sottogruppi/progetti NON sta qui, ma in inventory.tf (committato).
+
+# Per GitLab.com lascia cosi'; per self-managed/Dedicated cambia l'host.
+gitlab_base_url = "https://gitlab.com/api/v4/"
+
+# Full path del gruppo radice GIA' esistente su GitLab,
+# sotto cui verranno creati sottogruppi e progetti.
+parent_group_path = "la-mia-azienda"
